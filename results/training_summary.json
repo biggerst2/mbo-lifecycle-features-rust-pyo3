@@ -1,0 +1,10 @@
+{
+  "n_params": 2376968,
+  "best_epoch": 3,
+  "best_val_loss": 1.7817180528905656,
+  "best_ic": 0.0305590514220911,
+  "model": "GRU stub (mamba_ssm unavailable)",
+  "architecture": "6-layer GRU, d_model=256, d_input=20",
+  "training": "30 epochs, lr=3e-4 cosine, batch=64, seq=600 (60s)",
+  "note": "Heavy overfitting after epoch 3. Real Mamba SSM needs CUDA rebuild."
+}

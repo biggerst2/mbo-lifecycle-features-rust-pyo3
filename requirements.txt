@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+torch
+mamba-ssm
+gymnasium
+stable-baselines3
+databento
+maturin

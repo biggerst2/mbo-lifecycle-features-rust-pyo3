@@ -1,0 +1,156 @@
+{
+  "model": "Mamba SSM v1 (real mamba_ssm, FP32, optimized)",
+  "n_params": 2782472,
+  "best_epoch": 1,
+  "best_val_loss": 1.729627455274264,
+  "best_primary_ic": 0.013898161175847306,
+  "state_lgbm_ic": -0.01332725979930359,
+  "gate": "FAIL",
+  "epoch_log": [
+    {
+      "epoch": 1,
+      "train_loss": 1.63771,
+      "val_loss": 1.72963,
+      "ic": 0.0139,
+      "lr": 1e-05,
+      "time_s": 280.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.61057,
+      "val_loss": 1.75173,
+      "ic": 0.00827,
+      "lr": 2e-05,
+      "time_s": 273.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.60487,
+      "val_loss": 1.76286,
+      "ic": 0.0079,
+      "lr": 3e-05,
+      "time_s": 272.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.60078,
+      "val_loss": 1.7615,
+      "ic": 0.00667,
+      "lr": 3e-05,
+      "time_s": 274.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.59746,
+      "val_loss": 1.77077,
+      "ic": 0.0123,
+      "lr": 2.99e-05,
+      "time_s": 278.5
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.59654,
+      "val_loss": 1.75944,
+      "ic": 0.02123,
+      "lr": 2.96e-05,
+      "time_s": 278.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.5919,
+      "val_loss": 1.77677,
+      "ic": 0.01616,
+      "lr": 2.91e-05,
+      "time_s": 277.1
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.59018,
+      "val_loss": 1.78044,
+      "ic": 0.01457,
+      "lr": 2.84e-05,
+      "time_s": 273.9
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.58732,
+      "val_loss": 1.81764,
+      "ic": 0.01696,
+      "lr": 2.753e-05,
+      "time_s": 271.9
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.58386,
+      "val_loss": 1.79233,
+      "ic": 0.01814,
+      "lr": 2.649e-05,
+      "time_s": 274.6
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.57951,
+      "val_loss": 1.8057,
+      "ic": 0.00947,
+      "lr": 2.529e-05,
+      "time_s": 276.5
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.57664,
+      "val_loss": 1.8005,
+      "ic": 0.02002,
+      "lr": 2.396e-05,
+      "time_s": 277.3
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.57314,
+      "val_loss": 1.82147,
+      "ic": 0.00745,
+      "lr": 2.25e-05,
+      "time_s": 275.3
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.56925,
+      "val_loss": 1.83417,
+      "ic": 0.00965,
+      "lr": 2.094e-05,
+      "time_s": 272.3
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.56445,
+      "val_loss": 1.83153,
+      "ic": 0.01112,
+      "lr": 1.93e-05,
+      "time_s": 271.8
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.55919,
+      "val_loss": 1.83101,
+      "ic": 0.01654,
+      "lr": 1.76e-05,
+      "time_s": 271.5
+    }
+  ],
+  "config": {
+    "d_model": 256,
+    "d_state": 32,
+    "n_layers": 6,
+    "expand": 2,
+    "seq_len": 600,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "warmup_epochs": 3,
+    "n_epochs": 30,
+    "train_days": 90,
+    "val_days": 28,
+    "primary_weight": 1.0,
+    "aux_weight": 0.1,
+    "fp32": true,
+    "gru_fallback": false
+  }
+}

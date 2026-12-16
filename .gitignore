@@ -1,0 +1,30 @@
+# data and model artefacts
+*.parquet
+*.npz
+*.npy
+*.dbn
+*.zst
+*.csv.zst
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+/data/
+output/
+checkpoints/
+
+# vendor SDK files
+*_pb2.py
+rithmic_api/
+
+# environment and caches
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+target/
